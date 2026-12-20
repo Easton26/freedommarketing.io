@@ -68,6 +68,10 @@ nav {
   color: var(--white);
 }
 
+.nav-links a.btn:not(:hover) {
+  color: var(--bg);
+}
+
 .btn {
   display: inline-block;
   padding: 11px 28px;

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refund Policy | Freedom Marketing</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="index.html">
+      <img src="logo.png" alt="Freedom Marketing" />
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html#book" class="btn">Book a Call</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- LEGAL HERO -->
+    <div class="about-hero">
+      <span class="section-tag">Legal</span>
+      <h2 style="font-size: clamp(36px, 5vw, 64px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.05;">
+        Refund Policy
+      </h2>
+      <p class="legal-updated">Last updated: December 20, 2026</p>
+    </div>
+
+    <div class="legal">
+      <p>Freedom Marketing sells services, not physical products, so there is nothing to return. This policy explains when a payment can be refunded. It works together with our <a href="terms.html">Terms and Conditions</a> and your signed service agreement.</p>
+
+      <h3>1. Services</h3>
+      <p>Payments are for services already scheduled or delivered under your signed service agreement and are generally non-refundable. Your service agreement sets out exactly what each payment covers.</p>
+
+      <h3>2. Deposits</h3>
+      <p>A deposit marked "refundable" on your invoice or in your service agreement is refunded as set out in that agreement.</p>
+
+      <h3>3. Cancelling Monthly Services</h3>
+      <p>Monthly services can be cancelled as set out in your service agreement (usually 30 days written notice). You pay for services up to the end of the notice period. Payments for completed months are not refunded.</p>
+
+      <h3>4. Ad Spend</h3>
+      <p>Ad spend is paid by you directly to Meta, Google or the ad platform and is not refundable by Freedom.</p>
+
+      <h3>5. Billing Mistakes</h3>
+      <p>If you think you were charged the wrong amount or charged twice, email us within 14 days of the charge. If we made a mistake, we will refund the difference to your original payment method.</p>
+
+      <h3>6. How Refunds Are Paid</h3>
+      <p>Approved refunds go back to your original payment method through Whop. Your bank may take 5 to 10 business days to show the refund.</p>
+
+      <h3>7. Contact</h3>
+      <p>To ask about a refund: <a href="mailto:easton@freedommarketing.io">easton@freedommarketing.io</a> or <a href="mailto:marcus@freedommarketing.io">marcus@freedommarketing.io</a>.</p>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <img src="logo.png" alt="Freedom Marketing" />
+    </div>
+    <p>&copy; 2026 Freedom Marketing. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="refund.html">Refund Policy</a>
+    </div>
+    <p style="color: var(--gray); font-size: 13px;">Meta Ads · Facebook &amp; Instagram</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
