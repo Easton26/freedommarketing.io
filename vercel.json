@@ -7,6 +7,16 @@
       "source": "/onboarding",
       "destination": "https://link.freedommarketing.io/widget/form/lNubR0NvAT1s3lmXiRhx",
       "permanent": false
+    },
+    {
+      "source": "/reviews.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/reviews",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
