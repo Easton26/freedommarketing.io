@@ -29,19 +29,29 @@ img{display:block}
 summary::marker{color:#E86A6A}
 
 @media (max-width:760px){.nl{display:none!important}.pad{padding-left:22px!important;padding-right:22px!important}.row{grid-template-columns:1fr!important;gap:12px!important}.off{margin-top:0!important}}
+.mb{display:none;align-items:center;justify-content:center;width:46px;height:46px;margin-left:-28px;background:none;border:1px solid #454545;color:#fff;cursor:pointer}
+.mm{display:flex;flex-direction:column;padding:4px 22px 20px;background:#0D0D0D;border-bottom:1px solid #2A2A2A;font:500 18px Inter,Arial,sans-serif}.mm[hidden]{display:none}
+.mm a{padding:13px 0;border-top:1px solid #2A2A2A;color:#fff}
+@media (max-width:760px){.mb{display:inline-flex}.lg{width:128px!important}}
 .legal{max-width:800px;margin:0 auto;padding:0 64px 120px;font-family:Inter,Arial,sans-serif;color:#C4C4C4;font-size:17px;line-height:1.7}
 .legal h3{font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:23px;letter-spacing:-.02em;color:#fff;margin:48px 0 12px}
 .legal p,.legal li{margin:0 0 12px}.legal ul{padding-left:22px}.legal a{text-decoration:underline;text-underline-offset:4px;color:#fff}.legal strong{color:#fff}
 @media (max-width:760px){.legal{padding:0 22px 80px}}
+.mb{display:none;align-items:center;justify-content:center;width:46px;height:46px;margin-left:-28px;background:none;border:1px solid #454545;color:#fff;cursor:pointer}
+.mm{display:flex;flex-direction:column;padding:4px 22px 20px;background:#0D0D0D;border-bottom:1px solid #2A2A2A;font:500 18px Inter,Arial,sans-serif}.mm[hidden]{display:none}
+.mm a{padding:13px 0;border-top:1px solid #2A2A2A;color:#fff}
+@media (max-width:760px){.mb{display:inline-flex}.lg{width:128px!important}}
 </style>
+<script>document.addEventListener('DOMContentLoaded',function(){var b=document.querySelector('.mb'),m=document.getElementById('mm');if(!b)return;b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.hidden=true;b.setAttribute('aria-expanded','false')}})});</script>
 </head>
 <body>
 <div id="top" style="background: #0D0D0D; color: #fff; font-family: Inter, Arial, sans-serif; overflow: hidden">
 <header><nav class="pad" aria-label="Main" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 64px; color: #fff">
-<a href="/" aria-label="Freedom Marketing home"><img src="/img/logo.png" alt="Freedom Marketing" width="156" height="46" style="width: 156px; height: auto"></a>
+<a href="/" aria-label="Freedom Marketing home"><img class="lg" src="/img/logo.png" alt="Freedom Marketing" width="156" height="46" style="width: 156px; height: auto"></a>
 <div style="display: flex; align-items: center; gap: 40px; font-size: 15px; font-weight: 500"><div class="nl" style="display: flex; gap: 40px"><a href="/#services" style="padding: 12px 0">Services</a><a href="/#promise" style="padding: 12px 0">How we work</a><a href="/about" style="padding: 12px 0">About</a></div>
-<a href="/contact" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; background: #8B1A1A; color: #fff; font-weight: 600">Book a call</a></div>
+<a href="/contact" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; background: #8B1A1A; color: #fff; font-weight: 600; white-space: nowrap">Book a call</a><button class="mb" type="button" aria-expanded="false" aria-controls="mm" aria-label="Open menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </nav>
+<div id="mm" class="mm" hidden><a href="/#services">Services</a><a href="/meta-ads">Meta ads</a><a href="/google-ads">Google Ads</a><a href="/seo">SEO</a><a href="/websites">Websites</a><a href="/#promise">How we work</a><a href="/about">About</a><a href="/contact">Contact</a></div>
 <div class="pad" style="max-width: 800px; margin: 0 auto; padding: 72px 64px 32px"><p style="margin: 0 0 14px; font-size: 15px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #E86A6A">Legal</p><h1 style="margin: 0; font-family: Montserrat, Arial, sans-serif; font-weight: 800; font-size: clamp(38px, 5vw, 64px); line-height: 1.04; letter-spacing: -.04em">Privacy Policy</h1><p style="margin: 18px 0 0; font-size: 16px; color: #B5B5B5">Last updated: December 20, 2026</p></div></header>
 <main class="legal">
       <p>Freedom Marketing ("we", "us", "our") respects your privacy. This policy explains what personal information we collect through freedommarketing.io and our services, how we use it, and the choices you have. We handle personal information in line with Canada's Personal Information Protection and Electronic Documents Act (PIPEDA) and Alberta's Personal Information Protection Act (PIPA).</p>
