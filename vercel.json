@@ -2,6 +2,8 @@
   "buildCommand": null,
   "outputDirectory": ".",
   "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/onboarding",
@@ -9,14 +11,24 @@
       "permanent": false
     },
     {
-      "source": "/reviews.html",
-      "destination": "/",
-      "permanent": false
-    },
-    {
       "source": "/reviews",
       "destination": "/",
-      "permanent": false
+      "permanent": true
+    },
+    {
+      "source": "/reviews.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/#services",
+      "permanent": true
     }
   ]
 }
